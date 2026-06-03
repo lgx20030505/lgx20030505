@@ -1,16 +1,40 @@
-## Hi there 👋
+# Guanxi Liu
 
-<!--
-**lgx20030505/lgx20030505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Incoming Sc.M. Data Science Student at Brown University
 
-Here are some ideas to get you started:
+Economics-Mathematics Graduate from USC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Natural Language Processing
+- Political Stance Detection
+- Perspective-Aware Summarization
+- Machine Learning
+- Financial Analytics
+
+## Featured Projects
+
+### JointCL Political Stance Detection
+Contrastive learning framework for stance classification.
+
+### T5 Keyphrase Generation Pipeline
+Keyphrase extraction and stance analysis using T5.
+
+### Perspective-Aware Summarization
+Research on summarizing political documents with multiple viewpoints.
+
+### Forest Area Prediction
+BERT-based forecasting model for environmental data.
+
+## Technical Skills
+
+Python • PyTorch • Transformers • Scikit-Learn • SQL • R
+
+## Education
+
+- Brown University (Sc.M. Data Science, Incoming)
+- University of Southern California (B.S. Economics-Mathematics)
+
+## Contact
+
+Email: lgx20030606@gmail.com
